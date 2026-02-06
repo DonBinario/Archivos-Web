@@ -1,50 +1,50 @@
 body{
-    width: 80vw;
+    background-color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header,footer{
+    display: flex;
+    justify-content: center;
     justify-self: center;
+    width: 80vw;
+    padding: 20px;
+    border: 2px mediumblue solid;
+    background-color: paleturquoise;
+    color: darkblue;
 }
 
-header{
+nav{
     display: flex;
     justify-content: space-around;
-
-    background-color: darkblue;
-    color: white;
-
-    padding: 30px;
-    width: 100%;
+    justify-self: center;
+    width: 80vw;
+    padding: 20px;
+    border: 2px mediumblue solid;
+    background-color: steelblue;
+    color: darkblue;
 }
 
-footer{
+main{
     display: flex;
-    justify-content: space-around;
-
-    background-color: darkblue;
-    color: white;
-
-    padding: 30px;
-    width: 100%;
+    justify-content: center;
+    justify-self: center;
+    width: 80vw;
+    padding: 20px;
+    border: 2px mediumblue solid;
+    background-color: white;
+    color: darkblue;
 }
 
-section{
-    background-color: lightblue;
-    color: darkcyan;
-
-    padding: 30px;
-    width: 100%;
-}
-
-h2{
-    padding: 10px;
-    background-color: slategray;
-    color: white;
+img{
+    transform: scale(0.5);
 }
 
 a{
-    background-color: lightblue;
-    padding: 5px;
-    border-radius: 2px;
-    color: blue;
     text-decoration: none;
+    padding: 3px;
+    background-color: gold;
+    border-radius: 2px;
 }
 
 a:hover{
@@ -55,47 +55,12 @@ a:visited{
     color: blueviolet;
 }
 
-.cajahover{
-    text-align: center;
-    background-color: mediumblue;
-    padding: 20px;
-    color: white;
-    font-size: larger;
-    font-weight: bold;
-}
+@media (max-width: 960px){
+    header,footer,main,nav{
+        width: 90vw;
+    }
 
-.cajahover:hover{
-    background-color: blue;
-    cursor: pointer;
-}
-
-
-.botonactive{
-    height: fit-content;
-}
-
-.botonactive:active{
-    color: mediumblue;
-    background-color: darkturquoise;
-    border: black solid 1px;
-    border-radius: 2px;
-    width: 100px;
-    padding: 2px;
-}
-
-.botonactive:hover{
-    cursor: pointer;
-}
-
-input:focus{
-    background-color: lightgoldenrodyellow;
-}
-
-.etiquetachecked input:checked{
-    outline: 3px darkturquoise solid;
-}
-
-.spaninteractivo:hover{
-    color: red;
-    background-color: orange;
+    img{
+        transform: scale(0.35);
+    }
 }
